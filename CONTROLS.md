@@ -20,5 +20,3 @@ Open **Skate Southbank** from the main menu. **Esc** opens or closes the menu du
 The radio also works in the menu. **M** toggles playback, **Page Up** and **Page Down** select the previous and next tracks, and **Minus** and **Equals** adjust volume.
 
 **F1**, **F2**, and **F3** select low, medium, and high render resolution. These settings keep the park's original lighting and shadows.
-
-The development build can save a rendered screenshot using **F10**. Screenshots are written under `Saved/SouthbankEvidence`.

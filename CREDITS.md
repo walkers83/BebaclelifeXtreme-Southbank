@@ -5,3 +5,11 @@
 - Rider base and skeleton from MakeHuman Community. Rider assets include *Skin male African middleage* by Mindfront, *Crude T-shirt male* by Elvaerwyn, *Cargo Pants* by Cortu, and *MJ Cloth Shoes* by Margaret Toigo. [MakeHuman asset license information](https://github.com/makehumancommunity/makehuman/blob/master/LICENSE.ASSETS.md)
 - Eleven recordings supplied by Bebaclelife for the in-game radio.
 - Made with Unreal Engine by Epic Games.
+
+## Unreal Engine notices
+
+Bebaclelife Xtreme Southbank uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere.
+
+Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved.
+
+[Unreal Engine release guidance](https://www.unrealengine.com/release)

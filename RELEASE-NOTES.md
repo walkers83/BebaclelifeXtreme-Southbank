@@ -7,7 +7,7 @@
 - Mount and dismount, ollie, kickflip, heelflip, and grind. Foot IK adjusts to the deck and terrain.
 - Main menu, graphics presets, and the Bebaclelife radio with all 11 songs.
 
-Extract the Windows ZIP and launch `BebaclelifeXtreme_Reborn.exe`. Select **Skate Southbank** at the menu. Press **K** to reset if you ride beyond the scanned park boundary.
+Extract the Windows ZIP and launch `Reborn.exe`. Select **Skate Southbank** at the menu. Press **K** to reset if you ride beyond the scanned park boundary.
 
 See [controls](CONTROLS.md) and [credits](CREDITS.md) for details.
 
